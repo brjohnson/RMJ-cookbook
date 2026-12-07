@@ -20,7 +20,7 @@ await page.route('**/photo',async route=>{
   if(mode==='401')return route.fulfill({status:401,headers:h,body:'x'});
   if(mode==='429')return route.fulfill({status:429,headers:h,body:'x'});
   if(mode==='net')return route.abort();
-  route.fulfill({status:201,headers:{...h,'Content-Type':'application/json'},body:JSON.stringify({url:'https://johnson-cookbook-proxy.johnson-cookbook.workers.dev/photo/aaaaaaaaaaaaaaaaaaaaaaaa.jpg'})});
+  route.fulfill({status:201,headers:{...h,'Content-Type':'application/json'},body:JSON.stringify({url:'https://johnson-cookbook-proxy.brjcode.workers.dev/photo/aaaaaaaaaaaaaaaaaaaaaaaa.jpg'})});
 });
 await page.route('**/report',r=>r.fulfill({status:202,headers:{'Access-Control-Allow-Origin':'*'},body:''}));
 await page.goto('http://localhost:8000/admin.html',{waitUntil:'networkidle'});

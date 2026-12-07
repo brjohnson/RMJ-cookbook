@@ -43,7 +43,7 @@ const CONFIG = {
   // Paste the deployed worker URL here, e.g.
   // https://johnson-cookbook-proxy.<your-subdomain>.workers.dev
   // Leave blank to fall back to public CORS proxies.
-  RECIPE_PROXY_URL: "https://johnson-cookbook-proxy.johnson-cookbook.workers.dev",
+  RECIPE_PROXY_URL: "https://johnson-cookbook-proxy.brjcode.workers.dev",
 
   // Optional separate failure-report endpoint. Blank uses RECIPE_PROXY_URL + /report.
   // Deploy the updated worker before enabling. See proxy/REPORTING.md.
