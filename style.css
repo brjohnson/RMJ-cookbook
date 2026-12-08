@@ -1554,7 +1554,7 @@ textarea { resize: vertical; min-height: 120px; }
   .recipe-card:hover .card-image { transform: none; }
   .card-title { font-weight: 600; letter-spacing: -.025em; }
   .card-desc { color: var(--ink-light); }
-  .card-category, .recipe-cat-tag, .cat-section-pill { background: var(--accent-soft) !important; color: var(--accent-dark) !important; border-radius: 4px; letter-spacing: .045em; }
+  .card-category, .recipe-cat-tag, .cat-section-pill { border-radius: 4px; letter-spacing: .045em; }
   .card-fav.active { color: var(--accent); }
   .filter-select, .vc-btn, .fav-btn, .recipe-fav-btn { border-radius: 6px; }
   .vc-btn.active, .fav-btn.active { background: var(--accent); border-color: var(--accent); }
